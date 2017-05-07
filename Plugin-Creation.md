@@ -1,6 +1,6 @@
 ## First step
 ___
-In your favorite C# idea, add the reference to 
-    ManiaNextControl.dll
+In your favorite C# IDE, add the reference to 
+    `ManiaNextControl.dll`
 and
-    ManiaNextXMLRPC.dll
+    `ManiaNextXMLRPC.dll`
