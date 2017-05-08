@@ -16,13 +16,13 @@ namespace Author.PluginPack
 {
 	public class MyPlugin : Plugin
 	{
-		public override Task Init()
+		public override await Task Init()
 		{
-			// Set up the base functionnalities for the plugin*
+			// Set up the base functions for the plugin
 			await base.Init();
 
 			// Say "Hello world!" to the console output
 			CDebug.Log("Hello world!");
 		}		
 	}
-}```
+}
