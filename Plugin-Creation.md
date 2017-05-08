@@ -16,7 +16,8 @@ namespace Author.PluginPack
 {
 	public class MyPlugin : Plugin
 	{
-		public override await Task Init()
+		// Asynchronous init
+		public override async Task Init()
 		{
 			// Set up the base functions for the plugin
 			await base.Init();
