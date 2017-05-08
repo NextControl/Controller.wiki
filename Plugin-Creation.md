@@ -33,9 +33,11 @@ Now, if a server is added and loaded to the controller, you can send him a Hello
 Warning! for function `CPlugin.OnServerAdded(string)` the string argument can be wrong! Because we aren't connected to the server yet, we just may know his login, but it could be another one; but if you try to get the server by using `CManiaNextControl.XmlRPC_Clients[serverLogin]` it will still work even after loading! (Just don't keep the serverLogin in a permanant variable that will never change.)
 
 ```C#
-public override async Task OnServerAdded(string serverLogin)
+public override Task OnServerAdded(string serverLogin)
 {
 	CDebug.Log("Server added!");
+
+	return Task.CompletedTask;
 }
 
 public override async Task OnServerLoaded(string serverLogin)
@@ -43,6 +45,6 @@ public override async Task OnServerLoaded(string serverLogin)
 	var server = CManiaNextControl.XmlRPC_Clients[serverLogin];
 
 	// We get the server name by using the 'ServerInfo' (type of 'CServerInfo') variable.
-	server.Events.ChatSendServerMessage($"Hello {server.ServerInfo.Name}!");
+	await server.Events.ChatSendServerMessage($"Hello {server.ServerInfo.Name}!");
 }
 ```
