@@ -48,3 +48,26 @@ public override async Task OnServerLoaded(string serverLogin)
 	await server.Events.ChatSendServerMessage($"Hello {server.ServerInfo.Name}!");
 }
 ```
+
+## Compilation and installation on the server!
+___
+To compile, just do like you do with other C# projects (`CTRL+SHIFT+B`).
+Now, for the hardest part, you need to put your generated project in the right folder (`NextControlPath/plugins/`)
+
+![How to](https://cdn.discordapp.com/attachments/244514503323025408/311088945217929217/unknown.png)
+
+A .mncplugin file look like that (it's just a .XML file infact! 👍 )
+```XML
+<entry>MNC_MapInfo/MNC_MapInfo.dll</entry>
+<dependencies>
+	<dependency name="MNC_Jukebox.mncplugin" fallback="MNC_MapInfo/MNC_JukeboxFallbck.mncplugin"/>
+</dependencies>
+```
+    
+And now, start your controller to see how it look :) !
+
+## Common problems
+___
+# My plugin don't want to start!
+- Be sure that your plugins wasn't disabled in a server config (`.conf`)
+- Be sure that your plugin isn't disabled in the NextControl config (`.mncconf`)
