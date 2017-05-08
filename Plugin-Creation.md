@@ -1,6 +1,6 @@
 ## First step
 ___
-In your favorite C# IDE, add the reference to 
+In your favorite C# IDE, create a .NET Core library project, and add the reference to 
     `ManiaNextControl.dll`
 and
     `ManiaNextXMLRPC.dll`
