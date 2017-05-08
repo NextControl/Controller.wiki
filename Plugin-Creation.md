@@ -14,7 +14,7 @@ using ManiaNextControl.Debug;
 
 namespace Author.PluginPack
 {
-	public class MyPlugin : Plugin
+	public class MyPlugin : CPlugin
 	{
 		// Asynchronous init
 		public override async Task Init()
