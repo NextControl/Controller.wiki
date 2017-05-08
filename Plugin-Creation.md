@@ -63,6 +63,7 @@ A .mncplugin file look like that (it's just a .XML file infact! 👍 )
 	<dependency name="MNC_Jukebox.mncplugin" fallback="MNC_MapInfo/MNC_JukeboxFallbck.mncplugin"/>
 </dependencies>
 ```
+INFO ℹ️ : The file name of a .mncplugin is lowered automatically in the controller, so it's not case sensitive!
     
 And now, start your controller to see how it look :) !
 
