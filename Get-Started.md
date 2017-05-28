@@ -2,7 +2,7 @@
 TODO
 ## Configuration of a server
 ___
-Create a config for your server, it should be named `<serverlogin>.conf` where <serverlogin> is the login of your server, and it should be in the folder `NextControlPath/configs/`!
+Create a config for your server, it should be named `<serverlogin>.conf` where '<serverlogin>' is the login of your server, and it should be in the folder `NextControlPath/configs/`!
 
 A .conf file should look like that (it's a XML file!)
 ```XML
